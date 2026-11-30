@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this research dataset deposit; the associated article is a manuscript
+  in preparation.
+title: 'SAFE-GRID-DA20: input-timing and cold-start evaluation artifact'
+type: dataset
+version: '1.0.0'
+date-released: '2026-11-30'
+url: 'https://github.com/sai-kalyani-22/SAFE-GRID-benchmark/releases/tag/v1.0.0'
+authors:
+  - family-names: Rachapalli
+    given-names: Sai Kalyani
+  - family-names: Patnala
+    given-names: Siddhartha
+  - family-names: Pammina
+    given-names: Manoj
